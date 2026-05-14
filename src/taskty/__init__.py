@@ -1,0 +1,2 @@
+"""Taskty Telegram bot."""
+
